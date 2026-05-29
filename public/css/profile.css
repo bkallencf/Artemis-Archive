@@ -1,0 +1,484 @@
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.center-button {
+    align-items: center;
+}
+
+.card {
+    border-radius: 25px;
+    margin: 25px;
+    padding-bottom: 10px;
+    width: 700px;
+    background-color: #8e99a2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-create-account {
+    border-radius: 25px;
+    margin-top: 170px;
+    padding-bottom: 10px;
+    width: 700px;
+    background-color: #8e99a2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.submit-button {
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 25px;
+    margin: 5px;
+    background-color: #35a0e1;
+    color: white;
+    width: 150px;
+    height: 50px;
+    font-family: "Hanken Grotesk", sans-serif;
+}
+
+.submit-button:hover {
+    cursor:pointer;
+}
+
+#nav-text {
+    height: 30px;
+}
+
+#sign-in-button {
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 25px;
+    margin: 5px;
+    background-color: #393E46;
+    color: #35a0e1;
+    width: 150px;
+    height: 50px;
+    font-family: "Hanken Grotesk", sans-serif;
+}
+
+#sign-in-button:hover {
+    cursor: pointer;
+}
+
+.content {
+    display: flex;
+    min-height: 100vh;
+}
+
+.lefthand {
+    flex: 1;
+    background-color: #948979;
+}
+
+.lefthand a {
+    font-weight: bold;
+}
+
+.righthand {
+    flex: 5;
+    background-color:#393E46;
+}
+
+.left-profile {
+    padding-bottom: 10px;
+    padding-left: 20px;
+}
+
+.left-profile-link {
+    display: block;
+    padding-left: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.left-profile-indent {
+    padding-left: 55px;
+}
+
+.left-profile-indent-extreme {
+    padding-left: 85px;
+}
+
+.settings-link {
+    padding-left: 55px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.right-profile {
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-top: 25px;
+}
+
+.right-profile-center {
+    text-align: center;
+}
+
+hr {
+    border: none;
+    border-top: 3px solid #FFFFFF;
+    width: 90%;
+    margin: 20px auto;
+}
+
+.profile-row {
+    margin-bottom: 20px;
+}
+
+.profile-row label {
+    margin-left: 75px;
+   
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    width: 700px;
+}
+
+.input-row input {
+    margin-top: 10px;
+    margin-left: 75px;
+    margin-right: 50px;
+    flex: 1;
+    padding: 4px;
+}
+
+.input-row button {
+    border: none;
+    border-radius: 25px;
+    margin-top: 10px;
+    padding: 8px 20px;
+    width: 250px;
+    color: #FFFFFF;
+    background-color: #666769;
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.input-row button {
+    cursor: pointer;
+}
+
+.right-profile button {
+    border: none;
+    border-radius: 25px;
+    margin-top: 25px;
+    margin-left: 50px;
+    padding: 8px 20px;
+    width: 330px;
+    color: #fd1313;
+    background-color: #666769;
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 19px;
+    font-weight: 350;
+}
+
+.right-profile button:hover {
+    cursor: pointer;
+}
+
+#add-data-button {
+    border: none;
+    background: none;
+}
+
+#add-data-button img {
+    width: 90px;
+    height: 90px;
+}
+
+#add-data-button:hover {
+    cursor: pointer;
+}
+
+#trash-button {
+    position: fixed;
+    bottom: 25px;
+    left: 300px;
+    border: none;
+    background: none;
+}
+
+#trash-img {
+    width: 90px;
+    height: 90px;
+}
+
+#trash-button:hover {
+    cursor: pointer;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    margin-left: 90px;
+    width: 100px;
+    height: 40px;
+}
+
+.switch input { 
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #35a0e1;
+  -webkit-transition: .4s;
+  transition: .4s;
+
+  background-image: url(/images/sun-image.png);
+  background-size: 30px;
+  background-repeat: no-repeat;
+  background-position: 50px 5px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 30px;
+  width: 30px;
+  left: 5px;
+  bottom: 5px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+
+}
+
+input:checked + .slider {
+  background-color: #000000;
+  background-image: url(/images/moon-image.png);
+  background-position: 20px 5px;
+  background-size: 30px;
+  background-repeat: no-repeat;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #000000;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(55px);
+  -ms-transform: translateX(55px);
+  transform: translateX(55px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+.toggle-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#toggle-icon {
+    width: 50px;
+    height: 50px;
+}
+
+#centered-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* creates the color picker into a circle instead of a square*/
+input[type = "color"] {
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* Remove the default color swatch border and padding */
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch {
+  border: none;
+}
+
+.dropdown {
+    display: flex;
+    gap: 25px;
+}
+
+.dropdown-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.dropbtn {
+    background-color: #948979;
+    color: #000000;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+}
+
+.dropup {
+    position: fixed;
+    display: inline-block;
+    bottom: 25px;
+    right: 80px;
+}
+
+.dropup-content {
+  display: none;
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #948979;
+  min-width: 200px;
+  border-radius: 8px;
+  z-index: 1;
+}
+
+.dropup-actual-content {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+  padding-bottom: 10px;
+  padding-top: 7px;
+  padding-left: 10px;
+  text-decoration: none;
+  font-family: "Hanken Grotesk", sans-serif;
+  background-color: transparent;
+  border: none;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.dropup-actual-content img {
+    width: 30px;
+    height: 30px;
+    margin-right: 25px;
+}
+
+.dropup-actual-content a {
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.dropup-actual-content:hover {
+    background-color: #DFD0B8;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+
+.dropup-content.show {
+  display: block;
+}
+
+.dropup:hover .dropbtn {
+  cursor: pointer;
+}
+
+select {
+    text-align:center;
+    margin-left: 85px;
+        width: 160px;
+        height: 30px;
+    font-family: "Hanken Grotesk", sans-serif;
+    appearance: none;
+}
+
+.text-size-button {
+    display: flex;
+    gap: 0px;
+    margin-left: 85px;
+}
+
+.text-size-button input[type = "radio"] {
+
+   display: none;
+}
+
+.text-size-button label {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 700;
+    color: #000000;
+    background-color: #FFFFFF;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.text-size-button label:first-of-type {
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    font-size: 12px;
+}
+
+.text-size-button label:last-of-type {
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    font-size: 25px;
+}
+
+.text-size-button input[type="radio"]:checked + label {
+    background-color: #35a0e1;
+    color: #FFFFFF;
+}
+
+input {
+    height: 30px;
+}
+
+/* MY GRAPHS CSS */
+
+#my-graphs-contents {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 20px;
+    margin: 0px 120px 0px;
+    text-align: center;
+}
+
+#my-graphs-contents div {
+    height: 30vh;
+    width: auto;
+    text-align: center;
+}
+
+.my-graphs-img {
+    height: 60%;
+    width: auto;
+}

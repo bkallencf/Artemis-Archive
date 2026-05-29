@@ -1,0 +1,106 @@
+/* DATA PAGES CSS */
+#data-header {
+    text-align: center;
+}
+
+.data-page {
+    display: grid;
+    grid-template-columns: 5fr 6fr;
+    grid-template-areas: "explanation graph" "star-table data-display";
+    padding: 20px;
+    margin: 0px 120px 0px;
+}
+
+.data-page div#graph {
+    grid-area: graph;
+    padding: 0px 60px 0px;
+    width: 80%;
+}
+
+.data-page div#star-table {
+    z-index: 3;
+    grid-area: star-table;
+    box-sizing: border-box;
+}
+
+/* Scrolling table from Stack Overflow: https://stackoverflow.com/questions/12597897/how-do-i-make-a-table-scrollable */
+#star-table table {
+    display: block;
+    border-collapse: collapse;
+    overflow-y: scroll;
+    height: 200px;
+    width: 100%;
+}
+
+#star-table td, #star-table tr, #star-table th {
+    border: 1px solid #000000;
+    text-align: left;
+    padding: 8px;
+}
+
+#star-table thead {
+    background-color: #B1C3D1;
+}
+
+#star-table tbody tr:nth-child(even) {
+    background-color: #B1C3D1;
+}
+
+#star-table tbody tr:nth-child(odd) {
+    background-color: #7A838F;
+}
+
+.data-page div#data-display {
+    grid-area: data-display;
+    padding: 0px 60px 0px;
+}
+
+#star-name {
+    width: 40%;
+}
+
+#num-exoplanets {
+    width: 20%
+}
+
+#host-star-mass {
+    width: 40%;
+}
+
+.fraction {
+    display: inline-block;
+    position: relative;
+    vertical-align: middle;
+    letter-spacing: 0.001em;
+    text-align: center;
+}
+
+.fraction span {
+    display: block;
+    padding: 0.1em;
+}
+
+.fraction .symbol {
+    display: none;
+}
+
+.fraction .bottom {
+    border-top: thin solid #FFFFFF;
+}
+
+#save-graph {
+    width: 30%;
+    height: 40px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: #72ece0;
+    border: 2px solid #00bbff;
+    color: black;
+    font-family: 'Segoe UI';
+    font-size: medium;
+    cursor: pointer;
+}
+
+#graph-holder {
+    text-align: center;
+}

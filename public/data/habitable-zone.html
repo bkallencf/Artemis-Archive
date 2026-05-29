@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="./images/artemis-logo.png">
+        <link rel="stylesheet" href="/css/style.css">
+        <link href="/css/data.css" rel="stylesheet">
+        <script src="https://cdn.plot.ly/plotly-3.4.0.min.js" charset="utf-8"></script>
+        <script src="habitable-zone.js" defer></script>
+        <script src="/data/data.js" defer></script>
+        <script src="/nav.js" defer></script>
+        <script src="/footer.js" defer></script>
+        <title>Habitable Zones</title>
+    </head>
+    <body onload="createDataSet()">
+        <div id="nav-bar"></div>
+        <header>
+            <h1 id="data-header">Habitable Zones</h1>
+        </header>
+
+        <div class="data-page">
+            <div>
+                <p>
+                    A star's habitable zone is the zone for which liquid water can exist on a planet's surface. For the graph, this area is showcased
+                    in green, where any dots inside this zone have the potential for liquid water. For a simple non-binary system, the inner and
+                    outer edge of the habitable zone are defined by the following equations:
+                    <br>
+                    <div style="display: inline-flex; align-items: center;">
+                        Rᵢ = 
+                        <!-- Radical from Stack Overflow: https://stackoverflow.com/questions/62315454/is-it-possible-to-display-numbers-inside-a-square-root-symbol-in-html-javascri -->
+                        <span style="white-space: nowrap">
+                            &radic;(
+                                <div class="fraction">
+                                    <span>L</span>
+                                    <span class="symbol">/</span>
+                                    <span class="bottom">1.1</span>
+                                </div>
+                                )
+                        </span>
+                    </div>
+                    <br>
+                    <div style="display: inline-flex; align-items: center;">
+                        Rₒ = 
+                        <span style="white-space: nowrap">
+                            &radic;(
+                                <div class="fraction">
+                                    <span>L</span>
+                                    <span class="symbol">/</span>
+                                    <span class="bottom">0.53</span>
+                                </div>
+                                )
+                        </span>
+                    </div>
+                    <br>
+                    <br>
+                    NOTE: Planetary distance from its host star are represented accurately, however their positions within their orbits are chosen
+                    at random.
+                </p>
+            </div>
+            <div id="graph-holder">
+                <button type="button" onclick="saveGraph('habitable')" id="save-graph">Save Graph</button>
+                <div id="graph"></div>
+            </div>
+
+            <div id="star-table">
+                <form id="search-bar" onsubmit="createDataSet(this.search.value)">
+                    <input type="text" name="search" placeholder="Search" onkeyup="filterTable()"/>
+                </form>
+                <br>
+                <table>
+                    <thead>
+                        <tr>
+                            <th id="star-name">Star Name</th>
+                            <th id="num-exoplanets"># Exoplanets</th>
+                            <th id="host-star-mass">Host Star Mass (M☉)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="star-table-body"></tbody>
+                </table>
+            </div>
+            <!-- TOOD: implement this -->
+            <div id="data-display"></div>
+        </div>
+        <footer></footer>
+    </body>
+</html>

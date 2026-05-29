@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="/css/style.css" rel="stylesheet">
+        <link href="/css/profile.css" rel="stylesheet">
+        <script src="/profile/profile.js"></script>
+        <script src="/nav.js" defer></script>
+        <link rel="icon" type="image/x-icon" href="/images/artemis-logo.png">
+        <title>Artemis Archive: Profile</title>
+    </head>
+    <body>
+        <header>
+            <div id="nav-bar" defer></div>
+        </header>
+        <div class="content">
+            <div class="lefthand">
+                <a href="/profile/profile.html" class="left-profile-link">Profile</a>
+                <a href="/profile/my-graphs.html" class="left-profile-link">My Graphs</a> 
+                <hr>
+                <div class="left-profile">
+                    <a href="/profile/settings.html" class="left-profile-link">Settings</a> 
+                    <a href="/profile/settings.html#accessibility" class="settings-link">Accessibility</a>
+                    <br>
+                    <br>
+                    <a href="/profile/settings.html#data-preferences" class="settings-link">Data Preferences</a>
+                </div>
+            </div>
+
+            <div class="righthand">
+                <h1 class="right-profile">Profile</h1>
+                <form class="profile-row">
+                    <label for="username">Change Username</label>
+                    <div class="input-row">
+                        <input type="text" id="uname" name="uname" required>
+                        <button>Update Username</button>
+                    </div>
+                </form>
+                <form class="profile-row">
+                    <label for="email">Change Email Address</label>
+                    <div class="input-row">
+                        <input type="text" id="email" name="email" required>
+                        <button>Update Email</button>
+                    </div>
+                </form>
+                <form class="profile-row">
+                    <label for="number">Change Phone Number</label>
+                    <div class="input-row">
+                        <input type="text" id="number" name="number" required>
+                        <button>Update Phone Number</button>
+                    </div>
+                </form>
+                <div class="right-profile">
+                    <a href="/"><button onclick="logOut()">Sign out</button></a>
+                    <button>Change Password</button><br>
+                    <button>Delete Account</button>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

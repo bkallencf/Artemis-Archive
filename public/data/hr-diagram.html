@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="./images/artemis-logo.png">
+        <link rel="stylesheet" href="/css/style.css">
+        <link rel="stylesheet" href="/css/data.css">
+        <script src="https://cdn.plot.ly/plotly-3.4.0.min.js" charset="utf-8"></script>
+        <script src="hr-diagram.js" defer></script>
+        <script src="/data/data.js" defer></script>
+        <script src="/nav.js" defer></script>
+        <script src="/footer.js" defer></script>
+        <title>HR Diagram</title>
+    </head>
+    <body onload="createDataSet()">
+        <div id="nav-bar"></div>
+        <header>
+            <h1 id="data-header">HR Diagram</h1>
+        </header>
+
+        <div class="data-page">
+            <div>
+                <p>
+                    Plots a Hertzsprung-Russell Diagram, modeling temerature vs luminosity, with the available data of stars with exoplanets.
+                    Common features typical of a normal HR Diagram is the main sequence, Red Giant Branch, Asymptotic Giant Branch, Horizontal
+                    Branch, Supergiants, and White Dwarves.
+                    <br>
+                    <br>
+                    Of note in this instance is the lack of O stars, as expected for the relatively long time scales to form and observe planets.
+                </p>
+            </div>
+            <div id="graph-holder">
+                <button type="button" onclick="saveGraph('hr')" id="save-graph">Save Graph</button>
+                <div id="graph"></div>
+            </div>
+
+            <!-- Empty div to keep the table aligned -->
+            <div></div>
+            <div id="data-display"></div>
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <footer></footer>
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="/css/style.css" rel="stylesheet">
+        <link href="/css/profile.css" rel="stylesheet">
+        <script src = "redirect-login.js" defer></script>
+        <script src="profile.js" defer></script>
+        <script src="/nav.js" defer></script>
+        <link rel="icon" type="image/x-icon" href = "/images/artemis-logo.png">
+        <title>Artemis Archive : Login</title>
+    </head>
+    <body onload="checkLoggedIn()">
+        <div id="nav-bar" defer></div>
+        <div class="center">
+            <div class = "card">    
+                <img src="/images/artemis-logo.png" alt="Artemis Archive Logo" width="150" length="30">
+                <h1>Log In</h1>
+                <form id="loginForm" action="/login" method="POST">
+                    <label for="username">Username</label><br>
+                    <input type="text" id="username" name="username" required><br>
+
+                    <label for="password">Password</label><br>
+                    <input type="password" id="password" name = "password" required><br>
+                    
+                    <input class="submit-button" type="submit" value="Log In">
+                </form>
+                <h3 id="errorMessage"></h3>
+                <h3>Don't Have an Account?</h3>
+                <a href="./create-account.html">Create Account</a>
+            </div>  
+        </div>
+    </body>
+</html>

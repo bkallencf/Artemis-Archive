@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="./images/artemis-logo.png">
+        <link rel="stylesheet" href="/css/style.css">
+        <link href="/css/data.css" rel="stylesheet">
+        <script src="https://cdn.plot.ly/plotly-3.4.0.min.js" charset="utf-8"></script>
+        <script src="keplers-third.js" defer></script>
+        <script src="/data/data.js" defer></script>
+        <script src="/nav.js" defer></script>
+        <script src="/footer.js" defer></script>
+        <title>Kepler's 3rd Law</title>
+    </head>
+    <body onload="createDataSet()">
+        <div id="nav-bar"></div>
+        <header>
+            <h1 id="data-header">Kepler's 3rd Law</h1>
+        </header>
+
+        <div class="data-page">
+            <div>
+                <p>
+                    Kepler's 3rd law is used to describe the relationship between an object's distance (in the form of its semi-major axis) from its
+                    host star and its orbit. The formula is described as:
+                    <br>
+                    <br>
+                    <div style="display: inline-flex; align-items: center;">
+                        P² = <div class="fraction">
+                            <span>4π²</span>
+                            <span class="symbol">/</span>
+                            <span class="bottom">GM</span>
+                        </div>
+                         a³
+                    </div>
+                    <!-- Fraction from Stack Overflow: https://stackoverflow.com/questions/7525977/how-to-write-fraction-value-using-html -->
+                    <br>
+                    <br>
+                    When using units of a star's mass, a planet's average distance, and the planet's time to orbit (such as Solar Masses, AU, and yrs)
+                    this relationship works out to be 1-1, as the proportionality constant simplifies to:
+                    <br>
+                    <br>
+                    P² = a³
+                    <br>
+                    <br>
+                    This graph represents their relationship via a log-log plot, with the y-intercept representing the stellar mass.
+                </p>
+            </div>
+            <div id="graph-holder">
+                <button type="button" onclick="saveGraph('keplers')" id="save-graph">Save Graph</button>
+                <div id="graph"></div>
+            </div>
+
+            <div id="star-table">
+                <form id="search-bar" onsubmit="createDataSet(this.search.value)">
+                    <input type="text" name="search" placeholder="Search" onkeyup="filterTable()"/>
+                </form>
+                <br>
+                <table>
+                    <thead>
+                        <tr>
+                            <th id="star-name">Star Name</th>
+                            <th id="num-exoplanets"># Exoplanets</th>
+                            <th id="host-star-mass">Host Star Mass (M☉)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="star-table-body"></tbody>
+                </table>
+            </div>
+            <!-- TOOD: implement this -->
+            <div id="data-display"></div>
+        </div>
+        <footer></footer>
+    </body>
+</html>

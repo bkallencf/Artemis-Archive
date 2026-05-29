@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="/css/style.css" rel="stylesheet">
+        <link href="/css/profile.css" rel="stylesheet">
+        <script src="profile.js" defer></script>
+        <script src="/nav.js" defer></script>
+        <link rel="icon" type="image/x-icon" href="/images/artemis-logo.png">
+        <title>Artemis Archive: Sign Up</title>
+    </head>
+    <body onload="checkLoggedIn()">
+        <div id="nav-bar" defer></div>
+        <div class="center">
+            <div class="card-create-account">
+                <img src="/images/artemis-logo.png" alt="Artemis Archive Logo" width="150" length="30">
+                <h1>Sign Up</h1>
+                <form action="/register" method = "POST">
+                    <label for="username">Username</label><br>
+                    <input type="text" id="username" name="username" required><br>
+                    <br>
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name = "email"><br>
+                    <br>
+                    <label for="phone-number">Phone Number</label><br>
+                    <input type="tel" id="phone-number" name = "phoneNumber"><br>
+                    <br>
+                    <label for="password">Choose Password</label><br>
+                    <input type="password" id="pword" name = "password" required><br>
+                    <br>
+                    <label for="password">Confirm Password</label><br>
+                    <input type="password" id="confirm-pword" name = "confirmPassword" required><br>
+                    <br>
+                    
+                    <input id="sign-in-button" type="submit" value="Sign In">
+                </form>
+                <h3 id = "passwordMessage"></h3>
+                <h3>Already Have an Account?</h3>
+                <a href="/profile/login.html">Log In</a>
+            </div>
+        </div>
+    </body>
+</html>

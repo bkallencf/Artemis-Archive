@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="./images/artemis-logo.png">
+        <link rel="stylesheet" href="/css/style.css">
+        <link href="/css/data.css" rel="stylesheet">
+        <script src="https://cdn.plot.ly/plotly-3.4.0.min.js" charset="utf-8"></script>
+        <script src="inclinations.js" defer></script>
+        <script src="/data/data.js" defer></script>
+        <script src="/nav.js" defer></script>
+        <script src="/footer.js" defer></script>
+        <title>Inclinations</title>
+    </head>
+    <body onload="createDataSet()">
+        <div id="nav-bar"></div>
+        <header>
+            <h1 id="data-header">Inclinations</h1>
+        </header>
+
+        <div class="data-page">
+            <div>
+                <p>
+                    Shows the known inclinations of planetary orbits relative to the Earth.
+                    <br>
+                    <br>
+                    <br>
+                    NOTE: For most planets, inclination is unknown, and the resulting display is a biased sampling. Planets closer to a 90 degree
+                    inclination are also much easier to detect due to the observed spectroscopic differences of a planet in transit across the face
+                    its host star.
+                </p>
+            </div>
+            <div id="graph-holder">
+                <button type="button" onclick="saveGraph('inclinations')" id="save-graph">Save Graph</button>
+                <div id="graph"></div>
+            </div>
+
+            <!-- Empty div to keep the table aligned -->
+            <div></div>
+            <div id="data-display"></div>
+        </div>
+        <br>
+        <br>
+        <br>
+        <footer></footer>
+    </body>
+</html>
